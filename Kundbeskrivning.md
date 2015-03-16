@@ -8,4 +8,4 @@ Att presentera programmen stilrent och försöka skapa ett intresse hos besökar
 Sidan ska bestå av en startsida, och minst 3 andra sidor. Jag ska använda mig av stasis
 
 ## Media
-Siten ska innehålla 
+Siten ska innehålla material som det inte är copyright på och sedan ska det bearbetats med ickedestruktiv photobehandling i photoshop.
