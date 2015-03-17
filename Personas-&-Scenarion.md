@@ -10,6 +10,15 @@ Amanda går i nian och ska välja ett gymnasie att söka till. Hon är väldigt 
 
 ## Gymnasiesökande Elev #2
 ### Persona
-
+Han heter Philip och bor i en lägenhet utanför stockholm. Han har stora intressen för programmering och datorer. Hans familj har det inte jätte bra ställt men de har fortfarande en average levnadsstandard. Philip är 15 år gammal och gillar inte att idrotta så mycket, han sitter för det mesta bara hemma och spelar datorspel och programmerar.
 
 ### Senario
+Philip går som sagt i nian och ska välja ett gymnasium. Han är väldigt duktig på matte och logiska saker men historia och religion (SAM-ämnena) är inte hans starka sida. Han vill gärna söka till en bra skola som erbjuder en teknik linje med massa programmering. Han är ganska kräsen på hemsidor eftersom han har byggt en del själv, han gillar stilrena och simpla hemsidor. Han sitter i skolan och letar runt och hittar hemsidan och vill läsa mer hemma men han har inget internet i lägenheten så han skulle gärna vilja att det fanns en mobil applikation så att han kunde läsa mer osv hemifrån på sin mobil.
+
+
+## Gymnasiesökande Elev #3
+### Persona
+Denna eleven heter Adam och gillar inte att studera men han vill fortfarande kunna komma in på en bra linje och ta tag i sitt studerande. Han bor ganska långt ifrån centrala Stockholm och han vill gärna börja i Stockholm. Han är väldigt intresserad i SAM-ämnena men har inte de bästa betygen i skolan.
+
+### Senario
+Adam ska söka gymnasium men han har inte det bästa betygen i skolan och vill kunna läsa om vad det ungefär kommer krävas för att komma in på de olika linjerna. Så han vill ha info om de olika linjerna och
